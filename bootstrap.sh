@@ -166,7 +166,6 @@ while getopts "h?dsb" opt; do
     esac
 done
 
-fi
 if [ "$BINARIES" == "true" ]; then
     echo
     echo "Pull Hyperledger Fabric binaries"

@@ -1,0 +1,1 @@
+[31m2026-12-22 09:01:30.572 UTC 0001 ERRO[0m [main] [31;1mInitCmd[0m -> Cannot run peer because cannot init crypto, specified path "/workspaces/Blockchain-Agri-Food-supply-chain/agrifood/config/msp" does not exist or cannot be accessed: stat /workspaces/Blockchain-Agri-Food-supply-chain/agrifood/config/msp: no such file or directory
